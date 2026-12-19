@@ -1,39 +1,48 @@
-# Hi, I'm Ege! 👋
+# Hi, I'm Ege 👋
 
-Software Developer (EE background) focused on building clean, performant web apps and data-aware backends. I enjoy turning real problems into simple UIs and well-structured APIs. Recently exploring AI-assisted workflows, practical data modeling, and production hardening.
+Electrical engineer working where physical systems, software and data meet.
 
-- 🔭 Current focus: **Fantasy Court Vision** (React + Vite).
-- 📝 I write about tech, cinema, and culture on my blog: [**Aegean Dispatch**](https://erdagege.github.io/aegean-dispatch/).
-- 🎙️ I also host a culture/philosophy podcast: [**Açık Büfe Diyalog**](https://open.spotify.com/show/5IkatgeB5ZBbbAADZC9Tty?si=8fc45b383d6c40f5).
+By day I'm at NATO Headquarters in Brussels, on the modernization of an electronic access control system. I coordinate the rollout, troubleshoot hardware and software, and build the trackers and forecasts that keep the project on schedule. Before that I built SharePoint tools and Power BI reports at SHAPE, worked as a freelance full-stack developer, and wrote control software for a Raspberry Pi–based machine.
+
+In every role I've ended up building the tool that makes the work visible. This is where I build the rest.
+
+- 🔭 Current focus: **[Sixth Man](https://github.com/ErdagEge/sixth-man)**, roster analytics for fantasy basketball
+- 📝 Writing on tech, cinema and culture: [**Aegean Dispatch**](https://erdagege.github.io/aegean-dispatch/)
+- 🎙️ Hosting a culture and philosophy podcast: [**Açık Büfe Diyalog**](https://open.spotify.com/show/5IkatgeB5ZBbbAADZC9Tty?si=8fc45b383d6c40f5)
 
 ---
 
-## What I'm working on
+## Projects
+
+### 🏀 [Sixth Man](https://github.com/ErdagEge/sixth-man)
+Punt-category rankings and roster analysis for fantasy basketball managers: which players fit your build, and where your team wins or loses each week.
+`TypeScript` `Python`
 
 ### 🍿 [Movie Night Negotiator](https://github.com/ErdagEge/movie-night-negotiator)
-Pick a movie together. Create a lobby, everyone adds titles and ranks them, and the app computes a fair winner (Borda). It’s multiplayer, live, and free-tier friendly. Optional AI provides a short “why this fits everyone” rationale when you finalize.
+A live, multiplayer movie picker. Everyone adds and ranks titles in a shared lobby, and a Borda count picks a fair winner. An optional AI step explains why the pick works for the group.
+`Next.js` `TypeScript` `Supabase Postgres` `Tailwind` `OpenAI`
 
-### 🏀 [Fantasy Court Vision](https://github.com/ErdagEge/fantasy-court-vision)
-A React + Vite application for fantasy basketball managers who want quick punt-category rankings and roster analysis.
-
-### 🎬 [CineMCP](https://cinemcp-backend.onrender.com)
-An AI-assisted movie recommendation web app that personalizes suggestions using user preferences, mood, and real-time movie data from TMDB. Built with vanilla JavaScript (frontend) and modular Node.js/Express (backend), powered by a custom Model Context Protocol (MCP) with OpenAI integration.
+### 🎬 [CineMCP](https://github.com/ErdagEge/cinemcp) · [live app](https://cinemcp-backend.onrender.com)
+AI-assisted movie recommendations based on taste, mood and live TMDB data, served through a custom Model Context Protocol (MCP) layer.
+`Node.js` `Express` `JavaScript` `OpenAI` `Jest`
 
 ### 🌌 [Astrophage Tracker](https://github.com/ErdagEge/astrophage-tracker)
-Sci-fi themed, single-page React infographic dashboard that monitors solar irradiance on Earth using real NASA POWER API. Inspired by Project Hail Mary, the app simulates the fictional spread of "astrophage" by analyzing real-time energy loss.
+A sci-fi data dashboard inspired by *Project Hail Mary*. It uses real NASA POWER solar irradiance data to simulate the fictional spread of "astrophage".
+`React` `NASA POWER API`
 
-> More in pinned repos or on my repo tab.
-
----
-
-## Technologies & Tools
-
-`TypeScript` | `JavaScript` | `Python` | `C#` | `.NET` <br>
-`React` | `Next.js` | `Node.js` | `Express` | `Tailwind` <br>
-`PostgreSQL` | `MySQL` | `MongoDB` | `Firebase` | `Power BI`
+> More in the pinned repos and the repositories tab.
 
 ---
 
-## Let's Connect
+## What I work with
 
-Feel free to check out my projects, contribute, or reach out if you share similar interests
+**Build:** `TypeScript` `JavaScript` `Python` `C#` `.NET` `React` `Next.js` `Node.js` `Express` `Tailwind` <br>
+**Data:** `SQL` `PostgreSQL` `MySQL` `MongoDB` `Firebase` `Power BI` <br>
+**Hardware & operations:** `Raspberry Pi` `access control systems` `project tracking & forecasting`
+
+---
+
+## Let's connect
+
+I'm happy to talk about security technology, internal tooling, data projects or anything I've written about. <br>
+[LinkedIn](https://www.linkedin.com/in/egeerdag) · [X](https://x.com/EgeErdag) · [Blog](https://erdagege.github.io/aegean-dispatch/)
